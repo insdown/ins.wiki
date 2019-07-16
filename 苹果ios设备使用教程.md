@@ -29,11 +29,18 @@
  【5】下载安装完毕过后，`务必 退出刚刚登录的账号！`否则可能导致自己icloud被锁（被锁的人都是去 设置 里面登录的，通过appstore软件，右上角个人中心登录不会出现该情况，这一点希望大家注意）
 
 --------------------------------
- 【6】打开软件，首页`左上角扫一扫`，扫描节点二维码。
+ 【6】打开软件，首页`右上角添加`。
 
 <img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/05.jpg"  width="55%" height="50%"/>
 
 --------------------------------
- 【7】添加完节点后，`点开开关`即可。
+
+ 【7】选择类型`Subscribe`，输入`URL`。。
 
 <img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/06.jpg"  width="55%" height="50%"/>
+
+--------------------------------
+
+ 【8】添加完节点后，1）点击延迟测试，2）随便选择一栏有`绿色ms`显示的节点，3）最好`点开开关`即可。
+
+<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/07.jpg"  width="55%" height="50%"/>
