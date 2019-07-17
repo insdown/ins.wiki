@@ -1,16 +1,14 @@
-### 美区 apple id 账号：`ivvpncom@gmail.com`
+#### 美国appleid/appstore 免费账号：`shareapid@gmail.com`(请使用完毕退出账户)
 
-### 美区 apple id 密码：`Goto1100`
-#### 重要的事情说三遍，使用完毕务必退出账号，手机被锁变砖一律概不负责！
-#### 重要的事情说三遍，使用完毕务必退出账号，手机被锁变砖一律概不负责！
-#### 重要的事情说三遍，使用完毕务必退出账号，手机被锁变砖一律概不负责！
+#### 美国appleid/appstore 账户密码：`Share1100`(请使用完毕退出账户)
+(之前有个人用完没有退出账户，手机被锁了，花了200元去手机店强制解锁的）
 
 --------------------------------
- 【1】首先 打开手机蓝色`App Store`<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/01.jpg" width="5%" height="50%" />
+ 【1】首先 打开手机蓝色软件`App Store`<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/01.jpg" width="5%" height="50%" />
 
 
 --------------------------------
- 【2】右上角个人中心`退出账号`，准备登录最上方所给的`美区 apple id 账号`。
+ 【2】点击个人中心`退出账号`（必须退出自己的账号，因为此软件只能用美区美国appleid/appstore账号下载
 
 <img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/02.jpg" width="55%" height="50%" />
 
