@@ -44,7 +44,7 @@
 
  【7】选择类型`Subscribe`，输入`URL`。
 
-7.1（`URL`不知道哪里来的？请点击 [这个网站](http://ins66.com) 注册试用复制）
+7.1（`URL`不知道哪里来的？请点击 <a href="http://ins66.com" target="_blank">这个网站</a> 注册试用复制）
 
 <img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/06.jpg"  width="55%" height="50%"/>
 
