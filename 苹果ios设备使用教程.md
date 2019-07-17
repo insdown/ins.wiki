@@ -6,7 +6,7 @@
 #### 重要的事情说三遍，使用完毕务必退出账号，手机被锁变砖一律概不负责！
 
 --------------------------------
- 【1】打开ios设备的`App Store`软件，<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/01.jpg" width="5%" height="50%" /> （记得是打开`App Store`软件，不是去打开`设置`软件）
+ 【1】首先 打开手机蓝色`App Store`<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/01.jpg" width="5%" height="50%" />
 
 
 --------------------------------
@@ -35,7 +35,7 @@
 
 --------------------------------
 
- 【7】选择类型`Subscribe`，输入`URL`。。
+ 【7】选择类型`Subscribe`，输入`URL`。
 
 <img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/06.jpg"  width="55%" height="50%"/>
 
