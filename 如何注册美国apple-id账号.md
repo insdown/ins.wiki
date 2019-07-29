@@ -8,5 +8,5 @@
 
 ###### 补充，如想给美区```apple id```充值，某宝有充值卡，可以用，但是你会发现充值后，账户容易被🔒锁（看运气），需要自己联系苹果客服解锁，非常麻烦
 ###### 接下来 骚操作
-###### 推荐官方购卡地址 https://www.apple.com/shop/gift-cards/itunes-electronic
+###### 推荐官方购卡地址（需双币卡） https://www.apple.com/shop/gift-cards/itunes-electronic
 
