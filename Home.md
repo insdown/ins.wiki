@@ -7,7 +7,7 @@
 4|[电脑`Mac`设备使用教程-点我](https://github.com/insdown/ins/wiki/mac%E8%AE%BE%E5%A4%87%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
 
 
-### 【2】 免费ss/ssr节点分享(不定期修改密码,[稳定高速节点我注册购买](https://ins66.com))
+### 【2】 免费ss/ssr节点分享(不定期修改密码,[稳定高速节点我注册购买，季度仅需15元](https://ins66.com))
 
 服务器地址/IP:  ```jc1.myddns.me```
 
