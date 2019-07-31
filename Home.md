@@ -15,6 +15,6 @@
 
 远程端口:  ```12345```
 
-密码:  ```[www.ins66](https://ins66.com)```
+密码:  [www.ins66](https://ins66.com)
 
 加密方式:  ```aes-256-cfb```
