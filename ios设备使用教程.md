@@ -10,5 +10,5 @@
 【4】|登录成功后，appstore商店会自动切换到美国，界面相应显示英文，此时搜索`shadowrocket`，点击`下载`即可。|<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/04.jpg"  width="55%" height="30%"/>
 【5】|`shadowrocket`安装成功后，`务必 退出刚刚登录的账号！`|(之前有个人用完没有退出账户，手机被锁了，花了200元去手机店强制解锁的）
 【6】|打开软件，首页`右上角添加`。|<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/05.jpg"  width="55%" height="25%"/>
-【7】|选择类型`Subscribe`，输入`URL`。（`URL`不知道哪里来的？请点击 <a href="http://ins66.com" target="_blank">这个网站</a> 注册试用复制）|<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/06.jpg"  width="55%" height="25%"/>
-【8】|添加完节点后 8.1（点击延迟测试）8.2（随便选择一栏有`绿色ms`显示的节点）8.3（最后`点开开关`即可）|<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/07.jpg"  width="55%" height="30%"/>
+【7】|选择类型`Subscribe`，输入`订阅地址url`。（`订阅地址url`不知道哪里来的？请点击 <a href="https://ins66.com" target="_blank">这个网站</a> 注册购买）|<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/06.jpg"  width="55%" height="25%"/>
+【8】|添加完节点后 ，点击延迟测试，随便选择一栏有`绿色ms`显示的节点，最后`点开开关`即可|<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/07.jpg"  width="55%" height="30%"/>
