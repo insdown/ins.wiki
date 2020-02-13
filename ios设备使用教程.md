@@ -4,7 +4,7 @@
 
 1.2 进入首页 -> 右上角个人头像点进去 -> 下拉到最下面找到 ```退出登录```
 
-1.3 登录美区AppleID账户（```ub905f70@icloud.com``` ```Aa112211``` ）登录成功后，会自动切换为英文界面，因为是美区账号。
+1.3 登录美区AppleID账户（<a href="https://github.com/insdown/ins/wiki/%E7%BE%8E%E5%9B%BDapple-id-appstore-id%E8%B4%A6%E5%8F%B7%E5%88%86%E4%BA%AB" target="_blank">点这里查看账户密码</a>）登录成功后，会自动切换为英文界面，因为是美区账号。
 
 1.4 搜索软件 ```shadowrocket``` 下载
 
@@ -16,7 +16,7 @@
 
 2.1 打开shadowrocket软件，低下有4栏：```首页 配置 数据 设置```
 
-2.2 首页->右上角+（进入添加节点页面）->类型选```Subscribe```->URL填入http开头的服务订阅地址（若你没有订阅地址，<a href="https://www.ins66.com/register?aff=6fnRCzyg" target="_blank">点击注册获取</a>） -> 点击右上角 完成 保存回到首页
+2.2 首页->右上角+（进入添加节点页面）->类型选```Subscribe```->URL填入http开头的服务订阅地址（若你没有订阅地址，<a href="https://www.ins66.com/register?aff=6fnRCzyg" target="_blank">点击注册获取订阅地址</a>） -> 点击右上角 完成 保存回到首页
 
 2.3 点击底下4栏中的 设置->服务器订阅->打开 ```自动后台更新``` 开关
 
