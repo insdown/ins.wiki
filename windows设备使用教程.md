@@ -1,1 +1,3 @@
-等待更新
+#### 【1】下载windows ssr软件 [请点击我下载](https://raw.githubusercontent.com/insdown/ins/master/wj/ssrWin.zip)
+#### 使用教程如下图片 加载中...
+![加载中...](http://s1.wailian.download/2020/02/13/image_2020-02-12_19-39-39.png)
