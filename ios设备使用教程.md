@@ -4,7 +4,7 @@
 
 步骤|说明|图片
 --|:--:|:--:
-【1】|打开手机蓝色软件`App Store`|<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/01.jpg" width="23%" height="15%" />
+【1】|打开手机蓝色软件`App Store`|<img src="https://raw.githubusercontent.com/insdown/ins/master/img%E2%80%9C/01.jpg" width="23%" height="15%" />
 【2】|点击个人中心`退出账号`|<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/02.jpg" width="55%" height="15%" />
 【3】|输入最上面分享的`美国appleid/appstore`账户，点击`登陆`|<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/03.jpg"  width="55%" height="15%"/>
 【4】|登录成功后，appstore商店会自动切换到美国，界面相应显示英文，此时搜索`shadowrocket`，点击`下载`即可。|<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/04.jpg"  width="55%" height="15%"/>
