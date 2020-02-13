@@ -3,8 +3,7 @@
 （若你没有订阅地址，<a href="https://www.ins66.com/register?aff=6fnRCzyg" target="_blank">点击注册获取订阅地址</a>）
 
 #### 使用教程如下图片 若图片没显示就是加载中...
-![加载中...](http://s1.wailian.download/2020/02/13/image_2020-02-12_19-39-39.png)
-
+[![加载中...](http://s1.wailian.download/2020/02/13/image_2020-02-12_19-39-39.png)](http://wailian.work/image/54nfpq)
 ----
 ### 常见问题
 
