@@ -1,14 +1,23 @@
-#### 美国appleid/appstore 免费账号：`shareapid@gmail.com`(请使用完毕退出账户)
+【1】下载```shadowrocket```软件
 
-#### 美国appleid/appstore 账户密码：`Share1100`(请使用完毕退出账户)
+1.1 打开蓝色 App Store 软件（很多人打开 设置 软件，大错特错！不能打开 设置 软件）
 
-步骤|说明|图片
---|:--:|:--:
-【1】|打开手机蓝色软件`App Store`|<img src="https://raw.githubusercontent.com/insdown/ins/master/img%E2%80%9C/01.jpg" width="23%" height="15%" />
-【2】|点击个人中心`退出账号`|<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/02.jpg" width="55%" height="15%" />
-【3】|输入最上面分享的`美国appleid/appstore`账户，点击`登陆`|<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/03.jpg"  width="55%" height="15%"/>
-【4】|登录成功后，appstore商店会自动切换到美国，界面相应显示英文，此时搜索`shadowrocket`，点击`下载`即可。|<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/04.jpg"  width="55%" height="15%"/>
-【5】|`shadowrocket`安装成功后，`务必 退出刚刚登录的账号！`|(之前有个人用完没有退出账户，手机被锁了，花了200元去手机店强制解锁的）
-【6】|打开软件，首页`右上角添加`。|<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/05.jpg"  width="55%" height="15%"/>
-【7】|选择类型`Subscribe`，输入`订阅地址url`。（`订阅地址url`不知道哪里来的？请点击 <a href="https://ins66.com" target="_blank">这个网站</a> 注册购买）|<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/06.jpg"  width="55%" height="15%"/>
-【8】|添加完节点后 ，点击延迟测试，随便选择一栏有`绿色ms`显示的节点，最后`点开开关`即可|<img src="https://github.com/insdown/ins/blob/master/img%E2%80%9C/07.jpg"  width="55%" height="15%"/>
+1.2 进入首页 -> 右上角个人头像点进去 -> 下拉到最下面找到 ```退出登录```
+
+1.3 登录美区AppleID账户（```ub905f70@icloud.com``` ```Aa112211``` ）登录成功后，会自动切换为英文界面，因为是美区账号。
+
+1.4 搜索软件 ```shadowrocket``` 下载
+
+1.5 下载成功后，回到蓝色App Store 软件首页->右上角个人头像点进去->下拉到最下面找到```退出登录```，用完账号必须退出，不及时退出可能你的手机会被锁住。
+
+
+
+【2】使用```shadowrocket```软件
+
+2.1 打开shadowrocket软件，低下有4栏：```首页 配置 数据 设置```
+
+2.2 首页->右上角+（进入添加节点页面）->类型选```Subscribe```->URL填入http开头的服务订阅地址（若你没有订阅地址，<a href="https://www.ins66.com/register?aff=6fnRCzyg" target="_blank">点击注册获取</a>） -> 点击右上角 完成 保存回到首页
+
+2.3 点击底下4栏中的 设置->服务器订阅->打开 ```自动后台更新``` 开关
+
+2.4 完全杀掉退出shadowrocket软件，再重新打开，在首页 会自动更新订阅，（若没有更新，就手动点击一下服务器节点一栏）此时你会看到节点，选择你心仪的节点，打开最上面的 ```未连接``` 开关，即可使用。
