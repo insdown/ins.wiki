@@ -1,6 +1,6 @@
-#### 【1】下载windows ssr软件 [请点击我下载](https://raw.githubusercontent.com/insdown/ins/master/wj/ssrWin.zip)
+#### 【1】下载windows ssr软件 [请点击我下载](https://ins66.com/downxyz/ssrWin.zip)
 
-（若你没有订阅地址，<a href="https://www.ins66.com/register?aff=6fnRCzyg" target="_blank">点击注册获取订阅地址</a>）
+（若你没有订阅地址，<a href="https://www.ins66.com" target="_blank">点击注册获取订阅地址</a>）
 
 #### 使用教程如下图片 若图片没显示就是加载中...
 [![加载中...](http://s1.wailian.download/2020/02/13/image_2020-02-12_19-39-39.png)](http://wailian.work/image/54nfpq)
@@ -8,7 +8,7 @@
 ### 常见问题
 
 1)我的电脑打开这个软件/闪退/ 怎么办？
-下载 Windows备用SSR软件 [备用windows软件点击下载](https://raw.githubusercontent.com/insdown/ins/master/wj/SSTap.zip)，备用软件暂时没有详细教程，只有简单文字说明：
+下载 Windows备用SSR软件 [备用windows软件点击下载](https://ins66.com/downxyz/sstap.zip)，备用软件暂时没有详细教程，只有简单文字说明：
 
 打开 SSTap，选择 -> SSR订阅 -> SSR订阅管理，添加订阅地址
 
