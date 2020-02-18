@@ -1,3 +1,4 @@
+[美国appleid账号分享](https://github.com/insdown/ins/wiki/%E7%BE%8E%E5%9B%BDapple-id-appstore-id%E8%B4%A6%E5%8F%B7%E5%88%86%E4%BA%AB)
 ### 【1】 节点使用教程
 排序|说明
 :--|:--:
