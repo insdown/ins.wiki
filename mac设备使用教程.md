@@ -4,11 +4,11 @@
 
 【1】完整使用教程
 
-点击下载MAC shadowsocks软件
+[点击下载MAC shadowsocks软件](https://ins66.com/downxyz/ssrMac.dmg)
 
 1.1 服务器 -> 编辑订阅 -> 左下角+ 添加一个订阅，在订阅地址一栏 填入我的服务里面的http开头的服务订阅地址
 
-（若你没有订阅地址，<a href="https://www.ins66.com/register?aff=6fnRCzyg" target="_blank">点击注册获取订阅地址</a>）
+（若你没有订阅地址，<a href="https://www.ins66.com" target="_blank">点击注册获取订阅地址</a>）
 
 1.2 服务器 -> 手动更新订阅
 
