@@ -2,13 +2,13 @@
 #### 日本appleid/appstore 苹果免费账号分享
 #### 香港appleid/appstore 苹果免费账号分享
 
-国外/海外/香港/台湾/韩国/日本/美国苹果ID（Apple ID）分享 shadowrocket 小火箭 账号分享 下载 国外appleid注册
+国外/海外/香港/台湾/韩国/日本/美国苹果ID（Apple ID）分享 shadowrocket 小火箭 ssr/ss 节点账号分享 下载 国外appleid注册
 
 地区|账户|密码|说明
 :--|:--:|:--:|:--:
 美国|`ub905f70@icloud.com`|`Aa112211`|`2020年2月更新`
-日本|等待分享|等待分享|`使用完毕请退出账户`
-香港|等待分享|等待分享|`使用完毕请退出账户`
+日本|[付费id点我打开](https://fk.333300.xyz)|[付费id点我打开](https://fk.333300.xyz)|[付费id点我打开](https://fk.333300.xyz)
+香港|[付费id点我打开](https://fk.333300.xyz)|[付费id点我打开](https://fk.333300.xyz)|[付费id点我打开](https://fk.333300.xyz)
 
 【1】[免费ss/ssr节点-点我打开](https://github.com/insdown/ins/wiki)
 
