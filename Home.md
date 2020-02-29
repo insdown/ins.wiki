@@ -7,14 +7,14 @@
 3|[电脑`Windows`设备使用教程-点我](https://github.com/insdown/ins/wiki/windows%E8%AE%BE%E5%A4%87%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
 4|[电脑`Mac`设备使用教程-点我](https://github.com/insdown/ins/wiki/mac%E8%AE%BE%E5%A4%87%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
 
-### 【2】 免费 shadowrocket 小火箭 ssr节点 分享
+### 【2】 永久免费 shadowrocket 小火箭 ssr节点 分享
 
-可用时间 2020年2月23-2月28 ,不定期更新，请收藏本页面，严禁转载。
+可用时间 2020年3月01-2月02 ,不定期更新，请收藏本页面，严禁转载。
 
 
-<img src="https://ins66.com/downxyz/code/api.php?text=ssr://aGswMDEuY2xvdWRvby54eXo6OTAxOmF1dGhfYWVzMTI4X3NoYTE6Y2hhY2hhMjA6dGxzMS4yX3RpY2tldF9hdXRoOlQwMUhPREl3TUEvP29iZnNwYXJhbT1hR3N3TVdwaWFuTnVMbTFwWTNKdmMyOW1kQzVqYjIwJnByb3RvcGFyYW09TVRBd01EUTZhVzV6TmpZdVkyOXQmcmVtYXJrcz02YWFaNXJpdjZJcUM1NEs1TVEmZ3JvdXA9YVc1ek5qWXVZMjl0JnVkcHBvcnQ9MCZ1b3Q9MA"  height="300" width="300" />
+<img src="https://ins66.com/downxyz/code/api.php?text=ssr://aGswMDEuY2xvdWRvby54eXo6OTAxOmF1dGhfYWVzMTI4X3NoYTE6Y2hhY2hhMjA6dGxzMS4yX3RpY2tldF9hdXRoOlQwMUhPREl3TUEvP29iZnNwYXJhbT1hR3N3TVdwaWFuTnVMbTFwWTNKdmMyOW1kQzVqYjIwJnByb3RvcGFyYW09TVRBek16VTZhVzV6TmpZdVkyOXQmcmVtYXJrcz02SXFDNTRLNTVhNlk1NzJSYVc1ek5qWXVZMjl0Jmdyb3VwPWFXNXpOall1WTI5dCZ1ZHBwb3J0PTAmdW90PTA"  height="300" width="300" />
 
-```ssr://aGswMDEuY2xvdWRvby54eXo6OTAxOmF1dGhfYWVzMTI4X3NoYTE6Y2hhY2hhMjA6dGxzMS4yX3RpY2tldF9hdXRoOlQwMUhPREl3TUEvP29iZnNwYXJhbT1hR3N3TVdwaWFuTnVMbTFwWTNKdmMyOW1kQzVqYjIwJnByb3RvcGFyYW09TVRBd01EUTZhVzV6TmpZdVkyOXQmcmVtYXJrcz02YWFaNXJpdjZJcUM1NEs1TVEmZ3JvdXA9YVc1ek5qWXVZMjl0JnVkcHBvcnQ9MCZ1b3Q9MA```
+```ssr://aGswMDEuY2xvdWRvby54eXo6OTAxOmF1dGhfYWVzMTI4X3NoYTE6Y2hhY2hhMjA6dGxzMS4yX3RpY2tldF9hdXRoOlQwMUhPREl3TUEvP29iZnNwYXJhbT1hR3N3TVdwaWFuTnVMbTFwWTNKdmMyOW1kQzVqYjIwJnByb3RvcGFyYW09TVRBek16VTZhVzV6TmpZdVkyOXQmcmVtYXJrcz02SXFDNTRLNTVhNlk1NzJSYVc1ek5qWXVZMjl0Jmdyb3VwPWFXNXpOall1WTI5dCZ1ZHBwb3J0PTAmdW90PTA```
 
 
 
