@@ -9,7 +9,7 @@
 
 ### 【2】 永久免费 shadowrocket 小火箭 ssr节点 分享
 
-可用时间 2020年3月01-2月02 ,不定期更新，请收藏本页面，严禁转载。
+可用时间 2020年3月01-3月02 ,不定期更新，请收藏本页面，严禁转载。
 
 
 <img src="https://ins66.com/downxyz/code/api.php?text=ssr://aGswMDEuY2xvdWRvby54eXo6OTAxOmF1dGhfYWVzMTI4X3NoYTE6Y2hhY2hhMjA6dGxzMS4yX3RpY2tldF9hdXRoOlQwMUhPREl3TUEvP29iZnNwYXJhbT1hR3N3TVdwaWFuTnVMbTFwWTNKdmMyOW1kQzVqYjIwJnByb3RvcGFyYW09TVRBek16VTZhVzV6TmpZdVkyOXQmcmVtYXJrcz02SXFDNTRLNTVhNlk1NzJSYVc1ek5qWXVZMjl0Jmdyb3VwPWFXNXpOall1WTI5dCZ1ZHBwb3J0PTAmdW90PTA"  height="400" width="400" />
