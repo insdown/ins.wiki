@@ -6,9 +6,9 @@
 
 地区|账户|密码|说明
 :--|:--:|:--:|:--:
-美国|`ub905f70@icloud.com`|`Aa112211`|`2020年2月更新`
+美国|`ub905f70@icloud.com`|`Aa112211`|`2020年3月更新`
 日本|[付费id点我打开](https://fk.333300.xyz)|[付费id点我打开](https://fk.333300.xyz)|[付费id点我打开](https://fk.333300.xyz)
-香港|[付费id点我打开](https://fk.333300.xyz)|[付费id点我打开](https://fk.333300.xyz)|[付费id点我打开](https://fk.333300.xyz)
+香港|`d72e1885@icloud.com`|`Aa112211`|[付费id点我打开](https://fk.333300.xyz)
 
 【1】[免费ss/ssr节点-点我打开](https://github.com/insdown/ins/wiki)
 
