@@ -12,7 +12,7 @@
 
 【1】[免费ss/ssr节点-点我打开](https://github.com/insdown/ins/wiki)
 
-【2】[付费ss/ssr节点-点我打开](https://www.ins66.com)
+【2】[付费ss/ssr节点-点我打开](https://ins66.com)
 
 【3】[shadowrocket使用教程-点我打开](https://github.com/insdown/ins/wiki/ios%E8%AE%BE%E5%A4%87%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
 
