@@ -6,13 +6,14 @@
 
 地区|账户|密码|说明
 :--|:--:|:--:|:--:
-美国|`ub905f70@icloud.com`|`Aa112211`|`2020年3月更新`
-日本|[付费id点我打开](https://fk.333300.xyz)|[付费id点我打开](https://fk.333300.xyz)|[付费id点我打开](https://fk.333300.xyz)
-香港|`d72e1885@icloud.com`|`Aa112211`|[付费id点我打开](https://fk.333300.xyz)
+美国|`feiu91@163.com`|`Ad112211`|`2021年3月更新`
+日本|[付费id点我打开](https://idmy.info/)|[付费id点我打开](https://idmy.info/)|[付费id点我打开](https://idmy.info/)
+香港|`dhjd36@163.com`|`Ad112211`|[付费id点我打开](https://fk.333300.xyz)
 
-【1】[免费ss/ssr节点-点我打开](https://github.com/insdown/ins/wiki)
+登录提示apple id 安全，请选择其他选项-不升级
 
-【2】[付费ss/ssr节点-点我打开](https://ins66.com)
+【1】[登录提示apple id 安全，请选择其他选项-不升级](https://github.com/insdown/ins/wiki)
 
-【3】[shadowrocket使用教程-点我打开](https://github.com/insdown/ins/wiki/ios%E8%AE%BE%E5%A4%87%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
+【2】[付费v2ray节点-点我打开](https://ins66.com)
+
 
