@@ -1,11 +1,9 @@
-[美国appleid账号分享](https://github.com/insdown/ins/wiki/%E7%BE%8E%E5%9B%BDapple-id-appstore-id%E8%B4%A6%E5%8F%B7%E5%88%86%E4%BA%AB)
-### 【1】 v2ray节点使用教程
-排序|说明
+美国appleid账号分享、美国appstore账号、美区id、日本苹果账号、韩国appleid账号、免费apple账号
+### 【1】 美国appleid账号分享,2021年3月6日更新,
+账号|密码
 :--|:--:
-1|[苹果`ios`设备使用教程-点我](https://github.com/insdown/ins/wiki/ios%E8%AE%BE%E5%A4%87%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
-2|[安卓`Android`设备使用教程-点我](https://github.com/insdown/ins/wiki/android%E8%AE%BE%E5%A4%87%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
-3|[电脑`Windows`设备使用教程-点我](https://github.com/insdown/ins/wiki/windows%E8%AE%BE%E5%A4%87%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
-4|[电脑`Mac`设备使用教程-点我](https://github.com/insdown/ins/wiki/mac%E8%AE%BE%E5%A4%87%E4%BD%BF%E7%94%A8%E6%95%99%E7%A8%8B)
+```fwdb55@163.com```|```Ad112211```
+```njga35@163.com```|```Ad112211```
 
 ### 【2】 永久免费 shadowrocket 小火箭 v2ray节点 分享
 
