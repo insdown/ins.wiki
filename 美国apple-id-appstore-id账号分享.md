@@ -8,7 +8,7 @@
 :--|:--:|:--:|:--:
 美国|`feiu91@163.com`|`Ad112211`|`2021年3月更新`
 日本|[付费id点我打开](https://idmy.info/)|[付费id点我打开](https://idmy.info/)|[付费id点我打开](https://idmy.info/)
-香港|`dhjd36@163.com`|`Ad112211`|[付费id点我打开](https://fk.333300.xyz)
+香港|`dhjd36@163.com`|`Ad112211`|[付费id点我打开](https://idmy.info/)
 
 登录提示apple id 安全，请选择其他选项-不升级
 
