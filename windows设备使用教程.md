@@ -1,3 +1,9 @@
+### 以下教程已经过期，新教程移步 [新教程地址点我](https://idml.ml)
+### 以下教程已经过期，新教程移步 [新教程地址点我](https://idml.ml)
+### 以下教程已经过期，新教程移步 [新教程地址点我](https://idml.ml)
+
+***
+
 #### 【1】下载windows ssr软件 [请点击我下载](https://help.333300.xyz/downxyz/ssrWin.zip)
 
 （若你没有订阅地址，<a href="https://ins66.com" target="_blank">点击注册获取订阅地址</a>）
