@@ -14,6 +14,6 @@
 
 【1】[登录提示apple id 安全，请选择其他选项-不升级](https://github.com/insdown/ins/wiki)
 
-【2】[付费v2ray节点-点我打开](https://ins66.com)
+【2】[付费v2ray节点-点我打开](https://00xyz.xyz)
 
 
