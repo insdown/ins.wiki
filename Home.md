@@ -1,6 +1,6 @@
 美国appleid账号分享、美国appstore账号、美区id、日本苹果账号、韩国appleid账号、免费apple账号
 
-### 【1】 美国appleid账号分享,2021年3月6日更新,
+### 【1】 美国appleid账号分享,2021年3月15日更新,
 账号|密码|来源
 :--|:--:|:--:
 ```fwdb55@163.com```|```Ad112211```|[https://idml.ml](https://idml.ml)
@@ -14,15 +14,15 @@
 半价后5元/月|100G|720p，500兆光纤|instagram pinterset youtube节点
 半价后10元/月|200G|1080p，1000兆光纤|油管、推特、亚马逊节点
 
-[ins66.com 点击注册获取体验 shadowrocket 节点](https://ins66.com)
+[00xyz.xyz 点击注册获取体验 shadowrocket 节点](https://00xyz.xyz)
 
 下单输入优惠券IDML享受半价优惠
 
-[ins66.com 点击注册获取体验 v2ray 节点](https://ins66.com)
+[00xyz.xyz 点击注册获取体验 v2ray 节点](https://00xyz.xyz)
 
 下单输入优惠券IDML享受半价优惠
 
-[ins66.com 点击注册获取体验 clash 节点](https://ins66.com)
+[00xyz.xyz 点击注册获取体验 clash 节点](https://00xyz.xyz)
 
 下单输入优惠券IDML享受半价优惠
 
