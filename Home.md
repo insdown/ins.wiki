@@ -11,18 +11,18 @@
 ### 【2】 推荐 shadowrocket 小火箭 v2ray节点 clash节点 
 价格|流量|速度|备注
 :--|:--:|:--:|:--:
-半价后5元/月|100G|720p，500兆光纤|instagram pinterset youtube节点
-半价后10元/月|200G|1080p，1000兆光纤|油管、推特、亚马逊节点
+半价后17.5元/3月|100G|720p，500兆光纤|instagram pinterset youtube节点
+半价后27.5元/3月|200G|1080p，1000兆光纤|油管、推特、亚马逊节点
 
-[00xyz.xyz 点击注册获取体验 shadowrocket 节点](https://00xyz.xyz)
-
-下单输入优惠券IDML享受半价优惠
-
-[00xyz.xyz 点击注册获取体验 v2ray 节点](https://00xyz.xyz)
+[ 点击注册获取体验 shadowrocket 节点](https://00xyz.xyz)
 
 下单输入优惠券IDML享受半价优惠
 
-[00xyz.xyz 点击注册获取体验 clash 节点](https://00xyz.xyz)
+[ 点击注册获取体验 v2ray 节点](https://00xyz.xyz)
+
+下单输入优惠券IDML享受半价优惠
+
+[0 点击注册获取体验 clash 节点](https://00xyz.xyz)
 
 下单输入优惠券IDML享受半价优惠
 
